@@ -214,3 +214,10 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 5px; border-ra
   .career-item h3 span { margin-left: 8px; }
   .career-details-section { padding-top: 8px; }
 }
+
+.resume-heading { grid-template-columns: .55fr 2fr; gap: 48px; align-items: center; padding-bottom: 28px; }
+.resume-heading h2 { margin: 0; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.3; letter-spacing: -.04em; font-weight: 600; }
+.resume-heading > .eyebrow { padding-top: 0; }
+@media (max-width: 900px) {
+  .resume-heading { grid-template-columns: 1fr; gap: 12px; }
+}
