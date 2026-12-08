@@ -45,9 +45,14 @@ export const experiences: Experience[] = [
           "기존 대시보드의 지표 산식 검증",
           "대시보드 웹 페이지 개발",
           "사용자 권한 시스템 구축",
+          "Playwright·Python 기반 일일 데이터 정합성 검증 프로그램 개발",
         ],
-        outcomes: ["기존 대시보드의 산식 오류와 지표 정합성 문제를 발견하고 수정"],
-        tags: ["BI", "Data Validation", "Web", "Authorization"],
+        outcomes: [
+          "기존 BI·DI 대시보드·AI 에이전트·Gold의 4개 출처 수집·비교와 검증 엑셀 작성 자동화",
+          "기획·소통 담당자의 반복 검증 부담을 줄여 차이 확인과 이슈 조율에 집중하도록 지원",
+          "기존 대시보드의 산식 오류와 지표 정합성 문제를 발견하고 수정",
+        ],
+        tags: ["BI", "Data Validation", "Python", "Playwright", "Authorization"],
       },
       {
         title: "버거킹 BKR Keystone 구축",
@@ -56,9 +61,9 @@ export const experiences: Experience[] = [
         responsibilities: [
           "5개 웹 화면과 관련 비즈니스 로직 구현",
           "프롬프트 스크립트와 보고서 파일 연계",
-          "Docker 환경의 구독형 Claude와 웹 화면 연동",
+          "Docker 환경의 코드 분석 실행 기능과 웹 화면 연동",
         ],
-        outcomes: ["구독형 Claude를 활용해 토큰 단위 과금 API 방식 대비 코드 분석 비용 절감"],
+        outcomes: ["저장소 코드 분석부터 HTML 보고서 생성·조회까지 웹 기반 점검 흐름 구현"],
         tags: ["Claude", "Docker", "GitLab", "HTML Report"],
       },
       {
@@ -77,11 +82,11 @@ export const experiences: Experience[] = [
         period: "2026.01 — Present · 2026.12 종료 예정",
         description: "대상정보기술과 연계해 1차 오픈된 전사 AI 플랫폼의 LLM 처리 구조를 고도화하고 서비스를 운영합니다.",
         responsibilities: [
-          "LangChain·LangGraph 기반 처리 흐름을 병렬 Tool Calling 구조로 개선",
+          "LangGraph 기반 사전 판단 흐름을 Tool Calling 구조로 전환",
           "웹 페이지 결함 분석·수정 및 서비스 운영",
         ],
         outcomes: [
-          "도구 호출 병렬 처리로 평균 응답 시간을 60초에서 10초로 약 83% 단축",
+          "도구 없는 텍스트 경로의 모델 호출 3단계 → 1단계, 날씨 질문 사례 응답 시간 60초 → 12초(80% 단축)",
           "Python 환경에 JVM 기반 JAR를 연동해 한글 문서 파싱 기능 구현",
         ],
         tags: ["LangChain", "LangGraph", "Tool Calling", "Python", "JVM"],

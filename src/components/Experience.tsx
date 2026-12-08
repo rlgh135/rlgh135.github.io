@@ -1,3 +1,6 @@
+import { diStories } from "../data/diStories";
+import { daesangStories } from "../data/daesangStories";
+import { OutcomeStories } from "./OutcomeStories";
 import { experiences } from "../data/portfolio";
 
 export function Experience() {
@@ -24,7 +27,7 @@ export function Experience() {
     <section id="career-details" className="section career-details-section">
       <header className="resume-heading">
         <p className="eyebrow">PROJECT EXPERIENCE</p>
-        <h2>경력기술서</h2>
+        <h2>프로젝트</h2>
       </header>
       <div className="experience-list">
         {experiences.filter((experience) => experience.projects?.length).map((experience) => (
@@ -57,6 +60,9 @@ export function Experience() {
                         </div>
                       </div>
 
+                      {project.title === "삼성전자 DI Platform 구축" && <OutcomeStories stories={diStories} projectName="DI PLATFORM" />}
+                      {project.title === "삼성 Customer Voyager 구축" && <OutcomeStories />}
+                      {project.title === "대상 GenAI 고도화 및 운영" && <OutcomeStories stories={daesangStories} projectName="DAESANG GENAI" />}
                       <div className="tags">{project.tags.map((tag) => <span key={tag}>{tag}</span>)}</div>
                     </section>
                   ))}
