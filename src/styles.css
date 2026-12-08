@@ -198,3 +198,19 @@ a:focus-visible { outline: 2px solid var(--blue); outline-offset: 5px; border-ra
   .skill-group, .skill-group:first-child { padding: 0 0 24px; border-left: 0; border-bottom: 1px solid var(--line); }
   .skill-group:last-child { padding-bottom: 0; border-bottom: 0; }
 }
+
+.hero { padding-top: 100px; }
+.career-item { display: grid; grid-template-columns: .55fr 2fr; gap: 48px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+.career-period { margin: 5px 0 0; color: var(--muted); font: .72rem/1.7 var(--mono); }
+.career-item h3 { margin: 0; font-size: 1.1rem; letter-spacing: -.025em; }
+.career-item h3 span { display: inline-block; margin-left: 12px; color: var(--muted); font-size: .75rem; font-weight: 500; }
+.career-item div > p { margin: 7px 0 0; color: var(--muted); font-size: .84rem; }
+.career-details-section { padding-top: 24px; }
+.career-details-section .case-list { margin-top: 0; border-top: 0; }
+.career-details-section .case:first-child { padding-top: 0; }
+@media (max-width: 680px) {
+  .hero { padding-top: 64px; }
+  .career-item { grid-template-columns: 1fr; gap: 9px; padding-block: 24px; }
+  .career-item h3 span { margin-left: 8px; }
+  .career-details-section { padding-top: 8px; }
+}
